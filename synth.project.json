@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "foldout-camp-shelter-trailer",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/foldout-camp-shelter-trailer",
+  "entry_source": "source/foldout-camp-shelter-trailer.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

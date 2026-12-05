@@ -1,0 +1,35 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "catalogue_version": "2026-10-25",
+  "work_packet": "POIESIS-WP-CAMP-01",
+  "subject_id": "urn:qualia:design:foldout-camp-shelter-trailer:rev1",
+  "did": "did:q42:design:foldout_camp_shelter_trailer",
+  "title": "Vintage Brushed-Aluminum & Expedition Restoration Camper Trailer",
+  "provenance": "Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/{camp_home.rs,vehicles.rs} and the Vintage Camper Restoration & Co-Working Caravan illustrations.",
+  "reported_status": "incomplete",
+  "targets": {
+    "film": {
+      "status": "incomplete",
+      "evidence": "dist/foldout-camp-shelter-trailer-pbr.10d"
+    },
+    "open_world_game": {
+      "status": "incomplete",
+      "evidence": "dist/foldout-camp-shelter-trailer.10d"
+    },
+    "cartoon": {
+      "status": "incomplete",
+      "evidence": "dist/foldout-camp-shelter-trailer.10d"
+    }
+  },
+  "animation_clips_authored": [
+    "camp_setup_awning_and_stabilizer_jacks",
+    "trailing_axle_suspension_and_drawbar_pitch",
+    "roof_vent_hatch_and_solar_tilt",
+    "outdoor_education_desk_deploy"
+  ],
+  "technical_verification": "dist/verify-outputs.json",
+  "human_review": "not_performed",
+  "open_obligations": [
+    "CAT-001..CAT-193 full 193-row catalogue deliverable enumeration and human visual acceptance review remain open."
+  ]
+}

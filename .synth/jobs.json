@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-foldout-camp-shelter-trailer",
+      "kind": "compile",
+      "source": "source/foldout-camp-shelter-trailer.vibe",
+      "out": "dist/foldout-camp-shelter-trailer.hmc"
+    }
+  ]
+}
